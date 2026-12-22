@@ -1,6 +1,6 @@
 # Master prompts
 
-You paste one prompt into Claude Code: the start prompt, H1-START. It works for both handouts. Claude reads the step prompts in 05-docs/steps and runs them for you.
+You paste two prompts into Claude Code. H1-SETUP, once, copies the course template into your repository. H1-START starts every session after that. Claude reads the step prompts in 05-docs/steps and runs them for you.
 
 A few jobs happen in other tools: ChatGPT or Gemini, Claude Duet and a Claude chat. Claude fills those prompts in from your files, shows them in its reply and saves a copy in 07-outgoing/prompts. You copy them and paste them into the other tool. The samples are below, so you can see the pattern.
 
@@ -17,6 +17,20 @@ Words in [square brackets] are samples for Mei's Bakes, a small home bakery. If 
 
 ---
 
+## H1-SETUP: Copy the template and start the course
+Paste in: your Claude Code project, once only.
+
+```text
+Role: You are my course guide and build assistant for my website project.
+Task: Copy the course template into my own repository. Then start the course with me.
+Context: The template is public: https://github.com/aoio-design/Web_Development.git. My repository is the one I added to this project. It is new and has only a README file.
+Constraints: If this is the project chat, start one thread for this whole prompt and tell me to open it. Copy every file and folder, including the hidden .claude folder, but not the template's .git folder. Replace my README with the template's README. Do not change what is inside the files. Never write to the template.
+Output: One pull request on my repository called "Copy the course template", and its link. Tell me to click "Merge pull request", then "Confirm merge", then come back and type: merged.
+Check: Count the files in the template and in my copy, and tell me if the numbers match. When I type merged, check that my main branch has the files. Then read .claude/skills/course-guide/SKILL.md, follow it, and start with step H1-3.
+```
+
+---
+
 ## H1-START: Start or continue your course
 Paste in: Claude Code, at the start of every session.
 
@@ -24,7 +38,7 @@ Paste in: Claude Code, at the start of every session.
 Role: You are my course guide and build assistant for my website project.
 Task: Use the course-guide skill. Tell me which step I am at and guide me through it.
 Context: My progress is in 06-log/04-progress.md and my last handoff notes are in 06-log/03-session-notes.md.
-Constraints: One step at a time. Ask me one question at a time. Use only facts from my files and my answers. Follow every rule in CLAUDE.md.
+Constraints: If this is the project chat, start one thread for this and tell me to open it. One step at a time. Ask me one question at a time. Use only facts from my files and my answers. Follow every rule in CLAUDE.md.
 Output: The step I am at, what I must have done first, and what to have ready. Then the first question.
 Check: Wait for my answer before you change any file.
 ```
@@ -32,7 +46,7 @@ Check: Wait for my answer before you change any file.
 ---
 
 ## H1-FORM: Your fact form
-Paste in: Claude Code, in handout 1, step 4. Fill it in first. Leave a line empty if you do not know the answer.
+Paste in: Claude Code, in handout step 4. Fill it in first. Leave a line empty if you do not know the answer.
 
 ```text
 Business name:
