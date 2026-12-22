@@ -23,7 +23,7 @@
 - [ ] Home page loads its main content in [under 2.5 seconds] on a phone in [PageSpeed Insights]
 - [ ] sitemap.xml and robots.txt load on the live address
 - [ ] FAQ section has [five] questions with FAQ markup that matches the page
-- [ ] The six evidence screenshots can be taken from the live site
+- [ ] The keyword map and plan table in 06-log/05-keyword-map-and-plan.md are complete
 
 ## 4. Context: what you cannot work out from the files
 - Why we are doing this: [orders now come only by WhatsApp messages, and I want customers to find us on search and AI answers]

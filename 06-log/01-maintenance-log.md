@@ -1,6 +1,6 @@
 # Maintenance log: add one entry every time the site changes
 
-Copy the entry block below, fill it in, and keep the newest entry at the top.
+Claude adds an entry each time you publish a change. Check it. The newest entry stays at the top.
 
 ## Entry template
 - Date:
@@ -11,7 +11,6 @@ Copy the entry block below, fill it in, and keep the newest entry at the top.
 - Branch or pull request: [the name or number shown on GitHub]
 - How I checked it: [opened the page, ran the rich results test]
 - Uploaded to hosting on: [date]
-- Screenshot file name: [05-2026-12-15-contact.png]
 
 ## Entries
 (first entry here)

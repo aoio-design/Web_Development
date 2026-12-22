@@ -1,6 +1,6 @@
 # Design inspiration: ideas you like, in your own words
 
-Fill this in before you build your design file (handout 1, step 7). Claude reads it when it writes 01-project-files/03-design.md.
+Claude fills this in from the screenshots and notes you attach in the chat (handout 1, step 5). It reads it when it writes 01-project-files/03-design.md.
 
 ## Where to look
 
@@ -17,7 +17,7 @@ Four rules:
 3. Never copy a famous brand's design system into yours. Your site must look like your business, not like someone else's. Use these to see how rules are written, then write your own.
 4. Prize-winning sites are often heavy. Pick ideas that still work on a phone and load fast.
 
-Screenshots help Claude see exactly what you mean. Save each one with a name that says what you like, for example like-hero-layout-awwwards.png or like-contact-form-dribbble.png. Upload them to 00-incoming/references/ and tell Claude they are there. Claude moves them to 02-media/references/ after reading them. Never put them in 03-site/.
+Screenshots help Claude see exactly what you mean. Attach them in your Claude Code chat with one line each. Claude saves them in 02-media/references/ with a name that says what you like, for example like-hero-layout-awwwards.png. They never go in 03-site/.
 
 ## My references (aim for three to five)
 

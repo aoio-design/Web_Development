@@ -10,16 +10,16 @@ In this course, Duet does four jobs once a month:
 
 You stay in charge. Duet never publishes, never merges and never signs in to your accounts. You make the fixes, merge them and upload by hand, as before.
 
-## Set it up once (handout 1, step 20)
+## Set it up once (handout 2, step 10)
 Your site must be live first. The free tools need its web address.
-Paste master prompt H1-20 from 05-docs/02-master-prompts.md into Claude Duet. Replace the [samples]. Read the routine it shows you, then say "save".
+In Claude Code, type: next step. Claude writes prompt H2-DUET with your details. Paste it into Claude Duet. Read the routine it shows you, then say "save".
 
-## Each month (handout 2, "Your monthly routine")
+## Each month (handout 2, step 10)
 1. Read Duet's check-in message and the report files it names.
 2. Do the checks only you can do, because they need your sign-in: Search Console, and your five-question test in ChatGPT, Gemini and Perplexity.
-3. Reply to Duet with master prompt H2-M. It drafts your three fixes.
-4. Make each fix with your approval, run the review gates, merge, download and upload by hand.
-5. Add an entry to 06-log/01-maintenance-log.md.
+3. Reply to Duet with your results, in your own words. It drafts up to three fixes.
+4. Choose one fix and say "go". Duet starts a Claude Code session for it.
+5. In that session, check the change and type: publish my changes. Claude runs the review gates and writes the upload list and the log entry. You merge and upload by hand.
 
 ## When Duet asks before acting
 Duet may show a card asking you to allow an action. Read it first. Allow actions that read your repository or write a report or a draft branch. Refuse anything that publishes, merges, pays, signs in for you or messages another person.
@@ -28,7 +28,7 @@ Duet may show a card asking you to allow an action. Read it first. Allow actions
 If Duet cannot start a Claude Code session on your repository, or your plan does not include Duet:
 - Set up 01-monthly-audit-report.md as a Claude Code scheduled task (instructions are in that file). In Claude Code on the web, open "More" in the left menu, then "Scheduled".
 - Run the three free tools and the five-question test yourself each month, as in handout 2.
-- If you have Duet, use master prompt H1-20b for a monthly reminder and check-in only.
+- If you have Duet, use prompt H2-DUET-B for a monthly reminder and check-in only.
 - If you do not have Duet, set a monthly calendar reminder instead.
 
 ## Allowance
