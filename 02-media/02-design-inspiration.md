@@ -19,7 +19,7 @@ Four rules:
 
 Screenshots help Claude see exactly what you mean. Attach them in your Claude Code chat with one line each. Claude saves them in 02-media/references/ with a name that says what you like, for example like-hero-layout-awwwards.png. They never go in 03-site/.
 
-## My references (aim for three to five)
+## My references (one or two are enough for class)
 
 | # | Site and link | Screenshot file name | What I like, in plain words | What I will not use |
 |---|---|---|---|---|

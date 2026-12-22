@@ -10,11 +10,12 @@ You are reading the front page of your own copy of the course starter. Fill in t
 5. Attach photos and screenshots in the chat. Claude saves them in the right folder.
 6. When you want changes on your live site, type: publish my changes. Claude reviews them and opens a pull request. You merge it. Claude writes your upload list. You download the ZIP and upload the contents of 03-site to your hosting by hand.
 7. At the end of a long session, type: I am stopping. Write handoff notes.
+8. Fallen behind in class? Type: I am behind. Claude asks shorter questions and leaves the extras for later.
 
 Handout 1 has the steps to set up and build. Handout 2 has the steps to measure and improve.
 
 ## Your assessment evidence
-You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keyword map, and your plan table. Claude helps you fill the file in as you go. Handout 2, step 9 shows you how to take them.
+You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keyword map, and your plan table. Claude helps you fill the file in as you go. Handout 2, step 7 shows you how to take them.
 
 ## What each folder is for
 - README.md (this file) and CLAUDE.md keep their plain names on purpose. GitHub and Claude Code look for them by name.

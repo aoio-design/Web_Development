@@ -2,11 +2,11 @@
 
 ## 1. Goal: what should exist when this is done?
 - Business: [Mei's Bakes, a six-person home bakery in Tiong Bahru]
-- Job: [Build the first version of the website: Home, Menu, Order, About, Contact]
+- Job: [Build the first version of the website: Home, Menu and order, About and contact]
 - Visitor: [office workers and families who order for the weekend]
 - The one action a visitor must be able to take: [send a pre-order on WhatsApp]
-- Pages, in order: [Home, Menu, Order, About, Contact]
-- Target phrase for each page: [Home: sourdough pre-order Singapore | Menu: kueh delivery Tiong Bahru | Order: birthday cake pre-order]
+- Pages, in order: [Home, Menu and order, About and contact]
+- Target phrase for each page: [Home: sourdough pre-order Singapore | Menu and order: birthday cake pre-order | About and contact: home bakery in Tiong Bahru]
 
 ## 2. Constraints: what must not happen?
 - Files I will not allow you to touch: [prices.md, legal.html, 03-design.md]

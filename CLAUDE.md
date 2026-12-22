@@ -20,7 +20,7 @@ All site files live in the `03-site/` folder. `03-site/index.html` is the home p
 9. `06-log/05-keyword-map-and-plan.md` — my keyword map and plan table
 
 ## Course steps
-When I paste the start prompt, or say "next step", "where am I", "continue" or "publish my changes", use the course-guide skill. It covers both handouts. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
+When I paste the start prompt, or say "next step", "where am I", "continue", "I am behind" or "publish my changes", use the course-guide skill. It covers both handouts. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
 
 ## Rules you must follow
 - Work only inside `00-incoming/`, `02-media/`, `03-site/`, `06-log/`, `07-outgoing/` and `.claude/`. Do not change anything in `01-project-files/` unless I ask you to fill in or update a file there. Ask first.

@@ -31,6 +31,26 @@ Check: Wait for my answer before you change any file.
 
 ---
 
+## H1-FORM: Your fact form
+Paste in: Claude Code, in handout 1, step 4. Fill it in first. Leave a line empty if you do not know the answer.
+
+```text
+Business name:
+What we sell, in one sentence:
+Who our customers are:
+The one thing a visitor should do (WhatsApp, call, visit, book):
+Address or area we serve:
+Phone and WhatsApp number:
+Opening hours:
+Three to five products or services, with prices or price ranges:
+How to order or book:
+In business since, and licences or qualifications we can show:
+What we never claim:
+Five questions customers really ask us, with the true answers:
+```
+
+---
+
 # Prompts for other tools
 
 ## H1-IMAGE: Make your hero image
@@ -40,12 +60,12 @@ Paste in: free ChatGPT or Gemini.
 Role: You are a photographer and illustrator for a small business.
 Task: Create one image for [Mei's Bakes].
 Context: It is [the top image on the home page]. Subject: [a loaf of sourdough on a wooden counter next to a tray of kueh, morning light]. Style from my design file: [warm and natural, deep green and cream, soft side light].
-Constraints: [Wide, 16 by 9], with clear empty space on the [left] for text. No text in the image. No logos. No people's faces. Keep the background simple so it can be split into layers.
+Constraints: [Wide, 16 by 9], with clear empty space on the [left] for text. No text in the image. No logos. No people's faces. Keep the background simple.
 Output: One image. Then wait for my feedback.
 Check: When I ask for changes, change one thing at a time and keep the same style.
 ```
 
-## H1-LAYERS: Split the image into layers
+## H1-LAYERS: Split the image into layers (optional extra)
 Paste in: Gemini. Attach the image.
 
 ```text
