@@ -26,7 +26,7 @@ Going live: (not decided yet: own address, free address, or not in class)
 | H1-14 | GEO: clear and consistent facts | | |
 | H1-15 | Review with the four gates, merge | | |
 | H1-16 | Put the site live (skip if you are not going live) | | |
-| H1-17 | Two evidence screenshots | | |
+| H1-17 | Evidence screenshots | | |
 
 ## Later
 

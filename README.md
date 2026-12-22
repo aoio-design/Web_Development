@@ -16,7 +16,7 @@ You are reading the front page of your own copy of the course starter. Fill in t
 One handout has all the steps: set up, plan, build, improve for search and AI answers, and go live. You can finish the course without a web address.
 
 ## Your assessment evidence
-You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keyword map, and your plan table. Claude helps you fill the file in as you go. Handout step 17 shows you how to take them.
+You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keyword map, and your plan table. Claude helps you fill the file in as you go. If your site is not live, you also take four screenshots of your pages, opened on your own computer. Handout step 17 shows you how to take them all.
 
 ## What each folder is for
 - README.md (this file) and CLAUDE.md keep their plain names on purpose. GitHub and Claude Code look for them by name.
