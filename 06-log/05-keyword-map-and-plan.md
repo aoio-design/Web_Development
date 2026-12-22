@@ -1,6 +1,6 @@
 # Keyword map and plan table
 
-This file is your assessment evidence. Claude helps you fill it in, step by step. When it is finished, you take two screenshots of it: Section A, and Sections B to D (handout 2, step 9).
+This file is your assessment evidence. Claude helps you fill it in, step by step. When it is finished, you take two screenshots of it: Section A, and Sections B to D (handout 2, step 7).
 
 You choose the keywords and the actions. You write "Why this phrase" and Section D in your own words.
 
@@ -13,22 +13,19 @@ One row for each page on your site. One phrase or question for each page. No two
 
 ## Section B: baseline
 
-Zeros and "no data yet" are real results. Write them down.
+Zeros and "no data yet" are real results. Write them down. These three rows are enough. Add a row for any extra tool you run.
 
 | Indicator | Tool | Date | Result | What it means |
 |---|---|---|---|---|
-| Search: pages in Google | Google Search Console | | | |
-| Search: clicks and impressions | Google Search Console | | | |
-| Markup: errors on my main pages | Rich Results Test and Schema Markup Validator | | | |
+| Search: pages in Google, and clicks | Google Search Console | | | |
 | Speed: biggest problem on a phone | PageSpeed Insights | | | |
-| AI visibility: times my brand is mentioned | Ahrefs AI Visibility Checker | | | |
-| AI visibility: answers that name my business | My five questions in ChatGPT, Gemini, Perplexity and Claude | | | |
+| AI visibility: answers that name my business | My five questions in ChatGPT and Gemini | | | |
 
 My five questions (ask the same ones every month):
 
 ## Section C: actions
 
-Three to five actions, in the order you will do them.
+Three to five actions, in the order you will do them. Three is enough. Under "Change", say what you change and the problem it fixes.
 
 | # | Page | Change | Measure | Re-check date | Done or planned |
 |---|---|---|---|---|---|
