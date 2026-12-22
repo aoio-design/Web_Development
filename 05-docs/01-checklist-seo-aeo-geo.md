@@ -57,7 +57,7 @@ Tick each box only when you have seen it on your live website, not just on your 
 
 ## After you publish
 - [ ] The padlock shows and the address starts with https on every page. If not, tell your hosting support.
-- [ ] Run Google's rich results test on one page of each type. Screenshot the result.
+- [ ] Run Google's Rich Results Test on the home page, a service page and the About page. Check the FAQ page in the Schema Markup Validator (validator.schema.org), because Google's test no longer reads FAQ markup.
 - [ ] Add the site to Google Search Console and submit the sitemap.
 - [ ] Ask five real customer questions to ChatGPT, Gemini, Perplexity and Claude. Write down which mention you. Repeat every month. This is an observation, not a guarantee.
 - [ ] Compare your main page with two local competitors once a month. Take ideas, never their words.
