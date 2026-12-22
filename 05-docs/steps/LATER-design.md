@@ -1,6 +1,6 @@
-# H1-12-design: Change your website design
+# LATER-design: Change your website design
 
-Handout 1, step 12. Use any time after the course.
+Handout step 20. Use any time after the course.
 
 ## Before this step, the student does (outside Claude Code)
 Take a screenshot of the design idea and attach it in this chat.

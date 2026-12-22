@@ -1,6 +1,6 @@
 # Design inspiration: ideas you like, in your own words
 
-Claude fills this in from the screenshots and notes you attach in the chat (handout 1, step 5). It reads it when it writes 01-project-files/03-design.md.
+Claude fills this in from the screenshots and notes you attach in the chat (handout step 5). It reads it when it writes 01-project-files/03-design.md.
 
 ## Where to look
 

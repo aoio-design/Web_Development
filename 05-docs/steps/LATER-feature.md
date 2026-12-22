@@ -1,6 +1,6 @@
-# H1-12-feature: Add a feature to your website
+# LATER-feature: Add a feature to your website
 
-Handout 1, step 12. Use any time after the course.
+Handout step 20. Use any time after the course.
 
 ## Before this step, the student does (outside Claude Code)
 Nothing.

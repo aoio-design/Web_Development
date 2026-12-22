@@ -12,7 +12,7 @@ For each page in 03-site/:
    - Quotable sections: each section makes sense on its own and names the business, area or service instead of only "we". Flag long, hard sentences.
    - Hub and spokes: say which page is the hub for each main topic, and list spoke pages that do not link to their hub.
 2. Check that name, address, phone, hours and prices match 01-project-files/02-fact-sheet.md exactly.
-3. Check 03-site/sitemap.xml, 03-site/robots.txt and 03-site/llms.txt exist. Say which are missing. In robots.txt, list any Disallow rule that names an AI crawler (such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended) and ask if it is on purpose.
+3. Check 03-site/sitemap.xml, 03-site/robots.txt and 03-site/llms.txt exist. Say which are missing. If 06-log/04-progress.md says there is no web address yet, write "waits for web address" beside the sitemap, not Fix. In robots.txt, list any Disallow rule that names an AI crawler (such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended) and ask if it is on purpose.
 4. Check structured data matches the visible text on the page.
 5. Freshness: list pages whose content has not changed in six months (use the repository history). Suggest a real fact to check or update. Never change a date only to make a page look new.
 Output a table: Page | Item | Pass or Fix | What to change. Worst problems first.

@@ -1,12 +1,12 @@
-# H2-RECHECK: Check your numbers again
+# LATER-recheck: Check your numbers again
 
-Handout 2, "After the course". Use on the re-check date in your plan table.
+Handout step 20. Use on the re-check date in your plan table.
 
 ## Before this step, the student does (outside Claude Code)
-Run the same tools as in handout 2, steps 1 and 2. Paste each result or attach a screenshot of it.
+Search Google for the same phrase and ask the same five questions, as in handout step 10. If your site is live, also open Search Console ("Pages", then "Performance") and pagespeed.web.dev, and take a screenshot of each.
 
 ## Ask the student for
-The new results and their dates.
+The new results and their dates. If the site is not live, run the Lighthouse test from H1-10 again yourself.
 
 ## The step prompt (six parts)
 ```text

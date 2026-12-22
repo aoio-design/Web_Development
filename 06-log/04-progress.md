@@ -4,12 +4,14 @@ Claude updates this file. You can read it at any time.
 
 Current step: H1-3
 Branch: (none yet)
+Web address: (not known yet)
+Going live: (not decided yet: own address, free address, or not in class)
 
-## Handout 1: set up and build
+## In class
 
 | Step | What | Done (date) | Branch |
 |---|---|---|---|
-| H1-3 | Check your project works | | |
+| H1-3 | Copy the template and check your project works | | |
 | H1-4 | Brief, fact sheet and first keyword map | | |
 | H1-5 | Design file from your ideas | | |
 | H1-6 | Home page design with Claude Design (/design) | | |
@@ -17,18 +19,18 @@ Branch: (none yet)
 | H1-8 | Hero image and its prompt | | |
 | H1-8b | Make the hero move as you scroll | | |
 | H1-9 | Build the other pages | | |
-| H1-10 | Review with the four gates, open the pull request | | |
-| H1-11 | Put the site live and prove it is yours to Google | | |
+| H1-10 | Record your starting numbers | | |
+| H1-11 | Keyword map and plan table | | |
+| H1-12 | SEO: titles, headings, markup and speed | | |
+| H1-13 | AEO: answers that can be quoted | | |
+| H1-14 | GEO: clear and consistent facts | | |
+| H1-15 | Review with the four gates, merge | | |
+| H1-16 | Put the site live (skip if you are not going live) | | |
+| H1-17 | Two evidence screenshots | | |
 
-## Handout 2: measure and improve
+## Later
 
 | Step | What | Done (date) | Branch |
 |---|---|---|---|
-| H2-1 | Record your starting numbers | | |
-| H2-2 | Ask AI tools five questions | | |
-| H2-3 | Keyword map and plan table | | |
-| H2-4 | SEO: titles, headings, markup and speed | | |
-| H2-5 | AEO: answers that can be quoted | | |
-| H2-6 | GEO: clear and consistent facts | | |
-| H2-7 | Publish once, two evidence screenshots | | |
-| H2-8 | Monthly check with Claude Duet | | |
+| LATER-google | Connect your live site to Google Search Console | | |
+| LATER-duet | Monthly check with Claude Duet (live sites) | | |

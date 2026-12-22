@@ -1,6 +1,6 @@
-# H2-HUB: Plan a main page and its smaller pages
+# LATER-hub: Plan a main page and its smaller pages
 
-Handout 2, "Extra jobs". Use any time after the course.
+Handout step 20. Use any time after the course.
 
 ## Before this step, the student does (outside Claude Code)
 Nothing.

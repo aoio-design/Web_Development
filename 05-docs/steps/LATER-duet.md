@@ -1,6 +1,6 @@
-# H2-8: Set up your monthly check with Claude Duet
+# LATER-duet: Set up your monthly check with Claude Duet
 
-Handout 2, step 8.
+Handout step 19. The site must be live.
 
 ## Before this step, the student does (outside Claude Code)
 Your site is live.
@@ -19,4 +19,4 @@ Check: Ask me for the day and time, and the competitor sites, in one message.
 ```
 
 ## Next step
-None. The course steps are done. Extra jobs: H2-RECHECK on the re-check date, H2-HUB, H2-COMPARE and the H1-12 steps.
+None. The monthly check is set up. Extra jobs: LATER-recheck on the re-check date, LATER-hub, H2-COMPARE, LATER-content, LATER-design and LATER-feature.
