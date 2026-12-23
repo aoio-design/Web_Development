@@ -1,6 +1,6 @@
 # Master prompts
 
-You paste two prompts into Claude Code. H1-SETUP, once, copies the course template into your repository. H1-START starts every session after that. Claude reads the step prompts in 05-docs/steps and runs them for you.
+You paste three prompts into Claude Code. H1-SETUP, once, copies the course template into your repository. H1-START starts every session after that. H1-PUBLISH, in step 15, puts a practice copy of your site online. After class, H1-EXPORT helps you move to your own hosting. Claude reads the step prompts in 05-docs/steps and runs them for you.
 
 A few jobs happen in other tools: ChatGPT or Gemini, Claude Duet and a Claude chat. Claude fills those prompts in from your files, shows them in its reply and saves a copy in 07-outgoing/prompts. You copy them and paste them into the other tool. The samples are below, so you can see the pattern.
 
@@ -22,8 +22,8 @@ Paste in: your Claude Code project, once only.
 
 ```text
 Role: You are my course guide and build assistant for my website project.
-Task: Duplicate my teacher's repository into my own repository. Then start the course with me.
-Context: My teacher's repository is public: https://github.com/aoio-design/Web_Development.git. My repository is the one I added to this project. It is new and has only a README file.
+Task: Duplicate my trainer's repository into my own repository. Then start the course with me.
+Context: My trainer's repository is public: https://github.com/aoio-design/Web_Development.git. My repository is the one I added to this project. It is new and has only a README file.
 Constraints: If this is the project chat, start one thread for this whole prompt and tell me to open it. Copy every file and folder, including the hidden .claude folder, but not the .git folder. Replace my README. Do not change what is inside the files. Never write to my teacher's repository.
 Output: All the files in the main branch of my repository. If you need a pull request, open it and merge it yourself. I give you permission to merge this one only. Do not ask me to click anything on GitHub unless the merge is blocked.
 Check: Count the files in both repositories and tell me if the numbers match. Then read .claude/skills/course-guide/SKILL.md, follow it, and start with step H1-3.
@@ -41,6 +41,34 @@ Context: My progress is in 06-log/04-progress.md and my last handoff notes are i
 Constraints: If this is the project chat, start one thread for this and tell me to open it. One step at a time. Ask me one question at a time. Use only facts from my files and my answers. Follow every rule in CLAUDE.md.
 Output: The step I am at, what I must have done first, and what to have ready. Then the first question.
 Check: Wait for my answer before you change any file.
+```
+
+---
+
+## H1-PUBLISH: Put a practice copy of your site online
+Paste in: your Claude Code thread, in handout step 15.
+
+```text
+Role: You are my build assistant. You help me put a practice copy of my website online for free with GitHub Pages.
+Task: Copy my finished website into my public practice repository. Then help me switch the site on and check it.
+Context: My website is the 03-site folder in the main branch of my private repository. My public repository is new and has only a README file. Ask me for its link. Follow 05-docs/steps/H1-15.md.
+Constraints: Copy only what is inside 03-site, to the top level of my public repository. Never copy any other file or folder, because everyone can see a public repository. Do not change my private 03-site folder. You may write straight to the main branch of my practice repository. This permission is for that repository only. Never ask for my password.
+Output: First, a short list of the pages and the business details that everyone will be able to see. After the copy, my GitHub address, and what to click to switch the site on.
+Check: Do not copy anything until I reply: yes, publish. When I say the site is on, give me five things to look at, on my laptop and my phone.
+```
+
+---
+
+## H1-EXPORT: Move your site to your own hosting (optional, after class)
+Paste in: your Claude Code thread, when you have hosting.
+
+```text
+Role: You are my website moving helper. I am not technical.
+Task: Give me detailed instructions to download my website from GitHub and upload it by hand to the hosting I choose.
+Context: My website is the 03-site folder in the main branch of my private repository. Follow 05-docs/steps/LATER-hosting.md. Ask me for my hosting company, my web address, and if there is already a website at that address.
+Constraints: Look up my hosting company's own help pages first, and give me the links. If you cannot confirm a button or menu name, say so. Do not guess. Never connect to my hosting. Never ask for my password. If there is already a website, tell me how to back it up before I replace anything.
+Output: Numbered steps, in this order: put my web address on my pages, merge, download, unzip, upload, check, then switch off my GitHub practice site.
+Check: Give me one part at a time. Wait until I say done before the next part.
 ```
 
 ---

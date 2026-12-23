@@ -7,4 +7,4 @@ description: Change one business fact (price, hours, address, phone, service) ev
 3. Search every file in 03-site/ for the old value. List each file and line.
 4. After approval, change each one. Change nothing else.
 5. Check that structured data on those pages matches the new value.
-6. Tell the owner to type: publish my changes. That writes the log entry and the upload list.
+6. Tell the owner to type: publish my changes. That writes the log entry and puts the change online the way they chose.

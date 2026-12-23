@@ -1,6 +1,6 @@
 # LATER-duet: Set up your monthly check with Claude Duet
 
-Handout step 19. The site must be live.
+Handout step 18. The site must be live.
 
 ## Before this step, the student does (outside Claude Code)
 Your site is live.

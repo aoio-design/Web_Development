@@ -10,7 +10,7 @@ Claude adds an entry each time you publish a change. Check it. The newest entry 
 - Skill used, if any: [update-business-fact]
 - Branch or pull request: [the name or number shown on GitHub]
 - How I checked it: [opened the page, ran the rich results test]
-- Uploaded to hosting on: [date]
+- Online on: [date, and where: practice address or my own address]
 
 ## Entries
 (first entry here)
