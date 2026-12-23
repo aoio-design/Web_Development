@@ -67,6 +67,7 @@ Later, when the student asks:
 |---|---|
 | Connect my site to Google | LATER-google |
 | Set up my monthly check | LATER-duet |
+| I want to record my baseline | LATER-recheck, "The first time" |
 | I want to check my numbers again | LATER-recheck |
 | I want to put my site online | H1-15 for the free practice address, or LATER-hosting for their own hosting. Ask which |
 | I want to move to my own hosting, or the prompt H1-EXPORT | LATER-hosting |

@@ -1,12 +1,12 @@
 # LATER-duet: Set up your monthly check with Claude Duet
 
-Handout step 18. The site must be live.
+Handout step 18. The site must be live at the student's own web address. Do not set this up for the practice address.
 
 ## Before this step, the student does (outside Claude Code)
-Your site is live.
+Your site is live at your own web address, and you have recorded your real baseline.
 
 ## Ask the student for
-The day and time for the monthly check. Suggest a day about 4 weeks after the baseline date in Section B. Two competitor websites, if they know any.
+The day and time for the monthly check. Suggest a day about 4 weeks after their real baseline. Two competitor websites, if they know any.
 
 ## The step prompt (six parts)
 ```text

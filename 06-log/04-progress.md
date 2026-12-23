@@ -26,12 +26,13 @@ Practice address: (made in step 15)
 | H1-13 | GEO: clear and consistent facts | | |
 | H1-14 | Review with the four gates, merge | | |
 | H1-15 | Go live on GitHub (practice site) | | |
-| H1-16 | Measure: baseline, and evidence screenshots | | |
+| H1-16 | Measure, and evidence screenshots | | |
 
 ## Later
 
 | Step | What | Done (date) | Branch |
 |---|---|---|---|
 | LATER-hosting | Move to your own hosting, switch off the practice site | | |
+| LATER-recheck | Real baseline at your own web address, then every 4 weeks | | |
 | LATER-google | Connect your live site to Google Search Console | | |
 | LATER-duet | Monthly check with Claude Duet (live sites) | | |
