@@ -14,5 +14,5 @@ Add FAQ markup that matches the visible text.
 Put the draft on a new branch named draft/YYYY-MM, using the year and month of this run. Do not merge. Do not publish.
 End with: the facts used, anything NOT PROVIDED, and the claims a person must check.
 
-After each run: review the branch, run the review gates, then merge, download and upload by hand.
+After each run: review the branch, run the review gates, then merge, and type: publish my changes.
 Optional, not recommended: a weekly article. Google's spam policy warns about using AI to make many pages without adding value. If you do it, draft only, one real question, and review before anything is published.

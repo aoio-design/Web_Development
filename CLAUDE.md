@@ -20,26 +20,26 @@ All site files live in the `03-site/` folder. `03-site/index.html` is the home p
 9. `06-log/05-keyword-map-and-plan.md` — my keyword map and plan table
 
 ## Course steps
-When I paste the setup prompt or the start prompt, or say "next step", "where am I", "continue", "I am behind" or "publish my changes", use the course-guide skill. It covers the whole handout. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
+When I paste the setup, start, publish or export prompt, or say "next step", "where am I", "continue", "I am behind" or "publish my changes", use the course-guide skill. It covers the whole handout. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
 
 ## Rules you must follow
 - Work only inside `00-incoming/`, `02-media/`, `03-site/`, `06-log/`, `07-outgoing/` and `.claude/`. Do not change anything in `01-project-files/` unless I ask you to fill in or update a file there. Ask first.
 - I usually attach photos, screenshots and text in the chat. Save each one into the repository before you use it: originals in `02-media/` (design screenshots in `02-media/references/`), and tell me where. For a screenshot of a tool result, read the numbers and do not save the picture. `00-incoming/` is a spare drop box for files I upload on GitHub. When you use a file from it, keep the original in `02-media/` (screenshots go to `02-media/references/`), put a web-ready copy where it is needed, and tell me the incoming folder is empty again.
-- `07-outgoing/` is where you put things for me to take away: upload lists, checklists and drafts. Before you open a pull request that changes `03-site/`, write `07-outgoing/upload-list-YYYY-MM-DD.md` listing each file I must upload again, with its folder.
+- `07-outgoing/` is where you put things for me to take away: upload lists, checklists and drafts. If my site is on my own hosting, then before you open a pull request that changes `03-site/`, write `07-outgoing/upload-list-YYYY-MM-DD.md` listing each file I must upload again, with its folder.
 - Use only facts from `01-project-files/02-fact-sheet.md`. If a fact is missing, write NOT PROVIDED and ask me. Never guess prices, hours, awards, clients, reviews or numbers.
 - Never invent a customer quote, testimonial, team member or statistic.
 - Do not change prices, legal pages, contact details or `03-design.md` unless I ask.
 - Plan first. Show the plan. Wait for my "go ahead" before you create or change files.
 - Smallest change that does the job. Say which files you touched.
 - New pages and new articles are drafts. They go on a branch for my review. Never publish them yourself.
-- You never publish, and you never connect to my hosting account. I download the site folder and upload it to my hosting by hand.
+- You never publish, and you never connect to my hosting account. I download the site folder and upload it to my hosting by hand. There is one exception, my practice site: in step H1-15, and when I say "publish my changes" after that, you may copy the contents of `03-site/` into my own public practice repository, and only after I say yes in that conversation. Never copy any other file or folder there. This repository stays private.
 - Never put passwords, API tokens or customer data in any file in this repository.
 - If you do not know a screen, setting or command, say so. Do not make one up.
 - Claude Design (/design) follows every rule in this file.
 - Design inspiration sites (Awwwards, Dribbble, 21st.dev, Refero Styles) are for ideas only. Never copy a famous brand's design system. Never copy their layout, text, images, logos or code. Never install a package or component from them. Build what I describe in plain HTML and CSS.
 - If Claude Duet started this session, every rule in this file still applies. Write reports and drafts only. Never merge and never publish.
-- My site may not have a web address yet, and I may choose not to go live in class. Both are fine. Never make up a web address. Leave out the sitemap and full web addresses until I give you one.
-- Saved, merged and live are three different things. A change on a branch is saved, not live. Merged means it is in main. Live means I uploaded it to my hosting. When I ask "is it live?", tell me which of the three it is and list the files I still need to upload.
+- My site may not have its own web address yet, and I may choose not to go live in class. Both are fine. Never make up a web address. In `03-site/`, leave out the sitemap and full web addresses until I give you my own. My free GitHub address is for practice. Use it only in the public copy, `06-log/04-progress.md` and `06-log/05-keyword-map-and-plan.md`.
+- Saved, merged and live are three different things. A change on a branch is saved, not live. Merged means it is in main. Live means it is online, at my practice address or on my own hosting. When I ask "is it live?", tell me which of the three it is, at which address, and what is still to do.
 - My keyword map and plan table in `06-log/05-keyword-map-and-plan.md` are my assessment evidence. I choose the keywords and actions. I write "Why this phrase" and Section D myself. Never change that file during my assessment hour.
 - When I say I am stopping the session, or after a big piece of work such as a whole page, write handoff notes at the top of `06-log/03-session-notes.md`: date, branch name, what we finished, what is next, open questions and anything NOT PROVIDED. Make sure every change is saved on the branch. At the start of a new session, read those notes first.
 
@@ -54,7 +54,7 @@ When I paste the setup prompt or the start prompt, or say "next step", "where am
 - Video and heavy effects: muted, short, with a still image first. Never start sound.
 - Do not split the main heading into separate boxes per letter without keeping the real text readable by screen readers.
 - Every page gets structured data for everything on it that has a type, and it must match the visible page. Use Organisation or LocalBusiness on the home page, Service or Product on service pages, FAQPage on FAQ sections, Article on articles, and Person for a named owner or staff member who appears on the page. No generic placeholder markup.
-- Keep `robots.txt` in `03-site/`, and `sitemap.xml` once I have a web address. Do not block AI crawlers unless I decide that on purpose.
+- Keep `robots.txt` in `03-site/`, and `sitemap.xml` once I have my own web address. Do not block AI crawlers unless I decide that on purpose.
 - Use links that work from a folder, so the site opens from a downloaded copy. Prefer widely supported CSS.
 - Keep pages light: compress images, avoid large files, and tell me if an effect slows the page. When I paste a Lighthouse or PageSpeed Insights result, fix the largest problem first. Do not chase a perfect score.
 - Images: save photos as WebP. Give each image a width and height, and add `srcset` so phones get smaller files. Add `loading="lazy"` to images below the first screen. Never lazy-load the main hero image.

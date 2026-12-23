@@ -1,6 +1,6 @@
 # Keyword map and plan table
 
-This file is your assessment evidence. Claude helps you fill it in, step by step. When it is finished, you take two screenshots of it: Section A, and Sections B to D (handout step 17).
+This file is your assessment evidence. Claude helps you fill it in, step by step. When it is finished, you take two screenshots of it: Section A, and Sections B to D (handout step 16).
 
 You choose the keywords and the actions. You write "Why this phrase" and Section D in your own words.
 
@@ -11,15 +11,18 @@ One row for each page on your site. One phrase or question for each page. No two
 | Page and address | Target keyword or question | Why this phrase |
 |---|---|---|
 
-## Section B: baseline
+## Section B: baseline and results
 
-Zeros and "not found" are real results. Write them down. These three rows are enough. Add a row for any extra tool you run.
+"Before" is your site before you improved it. "After" is your site once it is improved and online. Your "after" numbers are the starting point for next month. Zeros and "not found" are real results. Write them down.
 
-| Indicator | Tool | Date | Result | What it means |
+| What I measure | Tool | Before (date, result) | After (date, result) | What it means |
 |---|---|---|---|---|
+| Speed: phone score, and the biggest problem | Lighthouse, run by Claude | | | |
+| Speed at my live address: phone score, and the biggest problem | PageSpeed Insights | | | |
 | Search: is my business on the first page for my main phrase | Google Search | | | |
-| Speed: phone score, and the biggest problem | Lighthouse, run by Claude before going live | | | |
 | AI visibility: answers that name my business | My five questions in ChatGPT and Gemini | | | |
+
+My five questions in ChatGPT and Gemini | | | |
 
 My five questions (ask the same ones every month):
 
