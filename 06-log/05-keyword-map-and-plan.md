@@ -11,9 +11,12 @@ One row for each page on your site. One phrase or question for each page. No two
 | Page and address | Target keyword or question | Why this phrase |
 |---|---|---|
 
-## Section B: baseline
+## Section B: my numbers
 
-Your baseline is your first set of numbers, recorded on the day your site goes online (step 16). You compare every later check with it. Zeros and "not found" are real results. Write them down. Do not change this table later.
+You fill this in at step 16. Numbers from your GitHub practice address are practice. Numbers from your own web address are your real baseline. Zeros and "not found" are real results. Write them down.
+
+Address measured:
+These numbers are (practice, or real baseline):
 
 | What I measure | Tool | Date | Result | What it means |
 |---|---|---|---|---|
@@ -35,9 +38,9 @@ Three to five actions, in the order you will do them. Three is enough. Under "Ch
 - Why the actions are in this order (two sentences):
 - One trend in how customers search or how AI answers work, and which action it changes (one sentence):
 
-## Section E: my later checks
+## Section E: my own web address, after the course
 
-After the course, check again every 4 weeks. Count from the baseline date. Use the same phrase, the same five questions and the same tools. This section is not part of your assessment.
+On the day your site goes live at your own web address, record your real baseline in the first row. Then check every 4 weeks. Use the same phrase, the same five questions and the same tools. Do not compare with your practice numbers. This section is not part of your assessment.
 
 | Date | Speed | Search | AI visibility | What I changed since the last check |
 |---|---|---|---|---|

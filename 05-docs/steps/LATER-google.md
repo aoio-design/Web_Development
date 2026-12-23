@@ -1,6 +1,6 @@
 # LATER-google: Connect your site to Google Search Console
 
-Handout step 17. The site must be live. Best done at the student's own address. They can practise with the GitHub address, and must do it again after a move.
+Handout step 17. The site must be live at the student's own web address. Do not set this up for the practice address.
 
 ## Before this step, the student does (outside Claude Code)
 Open search.google.com/search-console. Choose "URL prefix", type your full web address and click "Continue". Open the "HTML tag" method and copy the line. Do not click "Verify" yet.
@@ -19,7 +19,7 @@ Check: Check that the live sitemap.xml uses my live address. When the change is 
 ```
 
 ## After the prompt
-When the student says Google has verified the site, add one new row to Section B: Google Search Console, with today's date and what it shows. This is the baseline for Search Console. "No data yet" is a real result.
+When the student says Google has verified the site, add it to the newest row in Section E: Google Search Console, and what it shows. "No data yet" is a real result.
 
 ## Next step
 None. Suggest LATER-duet if it is not set up.

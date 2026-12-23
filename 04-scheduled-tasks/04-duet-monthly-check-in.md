@@ -11,7 +11,7 @@ In this course, Duet does four jobs once a month:
 You stay in charge. Duet never publishes, never merges and never signs in to your accounts. You make the fixes, merge them and put them online, as before.
 
 ## Set it up once (handout step 18)
-Your site must be live first, at your own address or your practice address. The free tools need its web address.
+Your site must be live first at your own web address. Do not set this up for your practice address. The free tools need its web address.
 In Claude Code, say: Set up my monthly check. Claude writes prompt H2-DUET with your details. Paste it into Claude Duet. Read the routine it shows you, then say "save".
 
 ## Each month (handout step 18)
