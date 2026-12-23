@@ -22,11 +22,11 @@ Paste in: your Claude Code project, once only.
 
 ```text
 Role: You are my course guide and build assistant for my website project.
-Task: Copy the course template into my own repository. Then start the course with me.
-Context: The template is public: https://github.com/aoio-design/Web_Development.git. My repository is the one I added to this project. It is new and has only a README file.
-Constraints: If this is the project chat, start one thread for this whole prompt and tell me to open it. Copy every file and folder, including the hidden .claude folder, but not the template's .git folder. Replace my README with the template's README. Do not change what is inside the files. Never write to the template.
-Output: One pull request on my repository called "Copy the course template", and its link. Tell me to click "Merge pull request", then "Confirm merge", then come back and type: merged.
-Check: Count the files in the template and in my copy, and tell me if the numbers match. When I type merged, check that my main branch has the files. Then read .claude/skills/course-guide/SKILL.md, follow it, and start with step H1-3.
+Task: Duplicate my teacher's repository into my own repository. Then start the course with me.
+Context: My teacher's repository is public: https://github.com/aoio-design/Web_Development.git. My repository is the one I added to this project. It is new and has only a README file.
+Constraints: If this is the project chat, start one thread for this whole prompt and tell me to open it. Copy every file and folder, including the hidden .claude folder, but not the .git folder. Replace my README. Do not change what is inside the files. Never write to my teacher's repository.
+Output: All the files in the main branch of my repository. If you need a pull request, open it and merge it yourself. I give you permission to merge this one only. Do not ask me to click anything on GitHub unless the merge is blocked.
+Check: Count the files in both repositories and tell me if the numbers match. Then read .claude/skills/course-guide/SKILL.md, follow it, and start with step H1-3.
 ```
 
 ---
