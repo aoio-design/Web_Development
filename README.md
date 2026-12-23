@@ -6,11 +6,11 @@ You are reading the front page of your own copy of the course starter. Fill in t
 1. Make sure this copy is private.
 2. Open Claude Code on the web and connect it to this repository.
 3. The first time, paste the setup prompt, H1-SETUP. It copies this template into your own repository. After that, paste the start prompt, H1-START, at the start of every session. Both are in 05-docs/02-master-prompts.md. In step 15, the publish prompt, H1-PUBLISH, puts a practice copy of your site online.
-4. Claude tells you which step you are at and what to have ready. Answer its questions. Then type: next step.
+4. Claude tells you which step you are at and what to have ready. If you see buttons, click them. If you do not, type: next step. Answer its questions.
 5. Attach photos and screenshots in the chat. Claude saves them in the right folder.
 6. When you want to publish changes, type: publish my changes. Claude reviews them and opens a pull request. You merge it. If you have a practice site on GitHub, Claude asks if it should update that too. If your site is on your own hosting, Claude writes your upload list and you upload by hand.
 7. At the end of a long session, type: I am stopping. Write handoff notes.
-8. Lost? Type: where am I. Claude tells you your step, what is done and what is left.
+8. Lost? Type: where am I. Stuck? Click "I'm stuck", or type: I am stuck. Claude tells you your step, what is done and what is left.
 9. Fallen behind in class? Type: I am behind. Claude asks shorter questions and leaves the extras for later.
 
 One handout has all the steps: set up, plan, build, improve for search and AI answers, go live on a free GitHub practice address, and measure. You do not need your own web address. After class, the export prompt, H1-EXPORT, helps you move to your own hosting.
