@@ -20,7 +20,9 @@ All site files live in the `03-site/` folder. `03-site/index.html` is the home p
 9. `06-log/05-keyword-map-and-plan.md` — my keyword map and plan table
 
 ## Course steps
-When I paste the setup, start, publish or export prompt, or say "next step", "where am I", "continue", "I am behind" or "publish my changes", use the course-guide skill. It covers the whole handout. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
+When I paste the setup, start, publish or export prompt, or say "next step", "where am I", "continue", "I am stuck", "I am behind" or "publish my changes", use the course-guide skill. It covers the whole handout. The step prompts are in `05-docs/steps/`. Run them for me. Do not ask me to copy them. A step prompt that tells you to fill in a file in `01-project-files/` is my permission to change that file, and only that file.
+
+Show me buttons where you can, so I can click instead of type. I ask you to do this at three points in every course step: a step card before it starts (Start, I'm stuck, I'm behind), after you show a plan (Go ahead, Change something), and when the step is finished (Next step, Stop for now). Wait for my answer each time. The course-guide skill has the details. If this session cannot show buttons, tell me the words to type. Typed words always work too.
 
 ## Rules you must follow
 - Work only inside `00-incoming/`, `02-media/`, `03-site/`, `06-log/`, `07-outgoing/` and `.claude/`. Do not change anything in `01-project-files/` unless I ask you to fill in or update a file there. Ask first.
@@ -29,7 +31,7 @@ When I paste the setup, start, publish or export prompt, or say "next step", "wh
 - Use only facts from `01-project-files/02-fact-sheet.md`. If a fact is missing, write NOT PROVIDED and ask me. Never guess prices, hours, awards, clients, reviews or numbers.
 - Never invent a customer quote, testimonial, team member or statistic.
 - Do not change prices, legal pages, contact details or `03-design.md` unless I ask.
-- Plan first. Show the plan. Wait for my "go ahead" before you create or change files.
+- Plan first. Show the plan. Wait for my "go ahead", typed or clicked, before you create or change files.
 - Smallest change that does the job. Say which files you touched.
 - New pages and new articles are drafts. They go on a branch for my review. Never publish them yourself.
 - You never publish, and you never connect to my hosting account. I download the site folder and upload it to my hosting by hand. There is one exception, my practice site: in step H1-15, and when I say "publish my changes" after that, you may copy the contents of `03-site/` into my own public practice repository, and only after I say yes in that conversation. Never copy any other file or folder there. This repository stays private.
