@@ -6,7 +6,7 @@ Handout step 18. The site must be live.
 Your site is live.
 
 ## Ask the student for
-The day and time for the monthly check. Two competitor websites, if they know any.
+The day and time for the monthly check. Suggest a day about 4 weeks after the baseline date in Section B. Two competitor websites, if they know any.
 
 ## The step prompt (six parts)
 ```text
