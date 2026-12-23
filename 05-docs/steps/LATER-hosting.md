@@ -26,7 +26,7 @@ Check: Give me one part at a time. Wait until I say done before the next part.
 5. Check: the student opens the address on a laptop and a phone. The padlock shows, all links and pictures work, and the address plus /robots.txt shows no "Disallow" line for an AI crawler they did not choose to block.
 6. Switch off the practice site, so Google does not see the same site at two addresses: public repository, "Settings", "Pages", the three dots beside "Your site is live at", "Unpublish site". The student can then delete the public repository. Write "switched off" beside "Practice address" in the progress file.
 7. Records: fill in the "online on" date, and put the new addresses in Section A of 06-log/05-keyword-map-and-plan.md.
-8. Measure again at the new address: run LATER-recheck today, to record new starting numbers. Then the student improves the pages (H1-10 to H1-14 again) and measures again in 30 days.
+8. Record a new baseline at the new address on the same day, as in H1-16. The old numbers belong to the practice address, so do not compare the two. Move the old Section B rows to Section E, marked "practice address". Set the first check 4 weeks after the new baseline, then every 4 weeks. Then the student can improve the pages again (H1-10 to H1-14).
 
 Say it is done only when the student tells you what they saw. You never connect to the hosting.
 

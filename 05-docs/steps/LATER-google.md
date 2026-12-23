@@ -19,7 +19,7 @@ Check: Check that the live sitemap.xml uses my live address. When the change is 
 ```
 
 ## After the prompt
-When the student says Google has verified the site, add one new row to Section B: Google Search Console, with today's date and what it shows under "After". "No data yet" is a real result.
+When the student says Google has verified the site, add one new row to Section B: Google Search Console, with today's date and what it shows. This is the baseline for Search Console. "No data yet" is a real result.
 
 ## Next step
 None. Suggest LATER-duet if it is not set up.

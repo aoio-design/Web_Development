@@ -11,20 +11,17 @@ One row for each page on your site. One phrase or question for each page. No two
 | Page and address | Target keyword or question | Why this phrase |
 |---|---|---|
 
-## Section B: baseline and results
+## Section B: baseline
 
-"Before" is your site before you improved it. "After" is your site once it is improved and online. Your "after" numbers are the starting point for next month. Zeros and "not found" are real results. Write them down.
+Your baseline is your first set of numbers, recorded on the day your site goes online (step 16). You compare every later check with it. Zeros and "not found" are real results. Write them down. Do not change this table later.
 
-| What I measure | Tool | Before (date, result) | After (date, result) | What it means |
+| What I measure | Tool | Date | Result | What it means |
 |---|---|---|---|---|
-| Speed: phone score, and the biggest problem | Lighthouse, run by Claude | | | |
-| Speed at my live address: phone score, and the biggest problem | PageSpeed Insights | | | |
+| Speed: phone score, and the biggest problem | PageSpeed Insights | | | |
 | Search: is my business on the first page for my main phrase | Google Search | | | |
 | AI visibility: answers that name my business | My five questions in ChatGPT and Gemini | | | |
 
-My five questions in ChatGPT and Gemini | | | |
-
-My five questions (ask the same ones every month):
+My five questions (ask the same ones at every check):
 
 ## Section C: actions
 
@@ -37,3 +34,10 @@ Three to five actions, in the order you will do them. Three is enough. Under "Ch
 
 - Why the actions are in this order (two sentences):
 - One trend in how customers search or how AI answers work, and which action it changes (one sentence):
+
+## Section E: my later checks
+
+After the course, check again every 4 weeks. Count from the baseline date. Use the same phrase, the same five questions and the same tools. This section is not part of your assessment.
+
+| Date | Speed | Search | AI visibility | What I changed since the last check |
+|---|---|---|---|---|

@@ -59,7 +59,7 @@ Tick each box only when you have seen it on your live website, not just on your 
 - [ ] The padlock shows and the address starts with https on every page. If not, tell your hosting support.
 - [ ] Run Google's Rich Results Test on the home page, a service page and the About page. Check the FAQ page in the Schema Markup Validator (validator.schema.org), because Google's test no longer reads FAQ markup.
 - [ ] Add the site to Google Search Console and submit the sitemap.
-- [ ] Ask five real customer questions to ChatGPT, Gemini, Perplexity and Claude. Write down which mention you. Repeat every month. This is an observation, not a guarantee.
+- [ ] Ask five real customer questions to ChatGPT, Gemini, Perplexity and Claude. Write down which mention you. Repeat every 4 weeks. This is an observation, not a guarantee.
 - [ ] Compare your main page with two local competitors once a month. Take ideas, never their words.
 - [ ] Ask new customers how they heard about you, and note it in your enquiry log.
 - [ ] Check your business is named the same way on directories, review sites and your social pages. Answer real questions in community groups only where you can genuinely help. Never post fake or paid reviews.
