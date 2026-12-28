@@ -23,7 +23,7 @@ When the student says Google has verified the site, add it to the newest row in 
 
 Two extras, only if the student wants them:
 - Search Console has a report on how often pages are shown in Google's generative AI results. A new or small site may not see it, or may see nothing yet. That is an AEO number for Section E.
-- Bing Webmaster Tools (bing.com/webmasters, free account) can take over a site from Search Console, and has a report on how often Microsoft's AI cites the pages. If you do not know its current screens, say so and look up its help pages.
+- Bing Webmaster Tools (bing.com/webmasters, free account) has a report on how often Microsoft's AI cites the pages. If you do not know its current screens, say so and look up its help pages.
 
 ## Next step
 LATER-profile.
