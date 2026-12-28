@@ -10,11 +10,11 @@ In this course, Duet does four jobs once a month:
 
 You stay in charge. Duet never publishes, never merges and never signs in to your accounts. You make the fixes, merge them and put them online, as before.
 
-## Set it up once (handout step 18)
+## Set it up once (handout step 21)
 Your site must be live first at your own web address. Do not set this up for your practice address. The free tools need its web address.
 In Claude Code, say: Set up my monthly check. Claude writes prompt H2-DUET with your details. Paste it into Claude Duet. Read the routine it shows you, then say "save".
 
-## Each month (handout step 18)
+## Each month (handout step 21)
 1. Read Duet's check-in message and the report files it names.
 2. Do the checks only you can do, because they need your sign-in: Search Console, and your five-question test in ChatGPT, Gemini and Perplexity.
 3. Reply to Duet with your results, in your own words. It drafts up to three fixes.

@@ -4,6 +4,9 @@ This file must keep this exact name so Claude Code finds it. Do not rename it.
 
 Business: {{BUSINESS_NAME}}   Owner: {{OWNER_NAME}}   Live address: {{LIVE_ADDRESS}}
 
+## The goal
+I am learning to use Claude to build a website, put it on a real website hosting service at my own web address, and improve it for SEO, AEO and GEO. Build every page and file in `03-site/` for that real website. My free GitHub address is only for practice in class. Never leave out something a real website needs because the practice address cannot use it.
+
 ## What this project is
 A plain static website: HTML, CSS and a little JavaScript. No frameworks, no database, no logins, no payments.
 All site files live in the `03-site/` folder. `03-site/index.html` is the home page.
@@ -62,6 +65,8 @@ Show me buttons where you can, so I can click instead of type. I ask you to do t
 - Images: save photos as WebP. Give each image a width and height, and add `srcset` so phones get smaller files. Add `loading="lazy"` to images below the first screen. Never lazy-load the main hero image.
 - Page structure: use proper tags (`header`, `nav`, `main`, `footer`, real `button`s and links), not plain boxes. Add a "skip to content" link at the top of every page. Keep a clearly visible outline on whatever has keyboard focus.
 - Accessibility target: WCAG 2.2 level AA. Text and background colours must pass the AA contrast check. The whole site must work with the keyboard alone.
+- The site has a favicon, made from my logo: a square PNG, larger than 48 by 48 pixels, linked from every page. Keep its file name the same.
+- Once I have my own web address, every page has a canonical link with its own full https address. The sitemap, the canonical links and the structured data all use the same form of the address.
 - Every page has the viewport tag. The site has a plain, friendly 404 page that links back to the home page.
 
 ## The four review gates (nothing goes live until all four pass)

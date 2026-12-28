@@ -1,5 +1,8 @@
 # My business website: starter repository
 
+## The goal
+By the end of this course you can use Claude to build a website, put it on a real website hosting service at your own web address, and improve it for SEO, AEO and GEO. The free GitHub address is only for practice in class.
+
 You are reading the front page of your own copy of the course starter. Fill in the files, then work with Claude Code on the web to build your site.
 
 ## How to work
@@ -13,7 +16,7 @@ You are reading the front page of your own copy of the course starter. Fill in t
 8. Lost? Type: where am I. Stuck? Click "I'm stuck", or type: I am stuck. Claude tells you your step, what is done and what is left.
 9. Fallen behind in class? Type: I am behind. Claude asks shorter questions and leaves the extras for later.
 
-One handout has all the steps: set up, plan, build, improve for search and AI answers, go live on a free GitHub practice address, and measure. You do not need your own web address. After class, the export prompt, H1-EXPORT, helps you move to your own hosting.
+One handout has all the steps: set up, plan, build, improve for search and AI answers, practise going live on a free GitHub address, and measure. Then you put your real website on your own hosting (step 17, with the export prompt, H1-EXPORT), check it, record your real baseline (step 18) and keep improving it. You do not need your own web address in class.
 
 ## Your assessment evidence
 You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keyword map, and your plan table. Claude helps you fill the file in as you go. Handout step 16 shows you how to take them.
@@ -25,7 +28,7 @@ You need two screenshots, both of 06-log/05-keyword-map-and-plan.md: your keywor
 - 02-media: your photos and images, the shot list and your design inspiration notes
 - 03-site: the website files Claude builds. Only what is inside this folder ever goes online.
 - 04-scheduled-tasks: the Claude Duet monthly check-in, and three monthly prompts it runs (or that you can run as scheduled tasks)
-- 05-docs: the SEO, AEO and GEO checklist, the master prompts, and the step prompts Claude runs for you (05-docs/steps)
+- 05-docs: the SEO, AEO and GEO guide (what each one means, the tools, and which files matter), the SEO, AEO and GEO checklist, the master prompts, and the step prompts Claude runs for you (05-docs/steps)
 - 06-log: your progress, your keyword map and plan table, your maintenance log, audit reports and session notes
 - 07-outgoing: upload lists and other things Claude prepares for you
 - .claude/skills: seven reusable instruction files. The folder starts with a dot and keeps its name on purpose.

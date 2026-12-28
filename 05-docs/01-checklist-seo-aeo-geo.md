@@ -1,6 +1,6 @@
 # SEO, AEO and GEO checklist for your website
 
-Tick each box only when you have seen it on your live website, not just on your laptop.
+This list is for your real website, at your own web address. Tick each box only when you have seen it there, not just on your laptop. You do this in step 18. 05-docs/03-seo-aeo-geo-guide.md explains each file.
 
 ## Before you publish
 - [ ] Every page has its own title (about 60 characters or fewer, easy to read) and meta description (about 160 characters or fewer).
@@ -33,6 +33,9 @@ Tick each box only when you have seen it on your live website, not just on your 
 - [ ] 03-site/sitemap.xml lists every public page.
 - [ ] 03-site/robots.txt does not block the site by accident (no line that says Disallow: / for everyone).
 - [ ] No page has a noindex tag by accident.
+- [ ] Every page has a canonical link with its own full https address. No GitHub practice address is left on any page.
+- [ ] http, and the other form of your address (with or without www), lead to your one main address.
+- [ ] A favicon, made from your logo, shows in the browser tab.
 - [ ] Lighthouse check run in PageSpeed Insights on your phone view. Fix the largest problem the tool names. Do not chase a perfect score. Google says Core Web Vitals are used by its ranking systems, but a good score does not guarantee a good position.
 
 ## AEO: be quoted as an answer
@@ -58,7 +61,7 @@ Tick each box only when you have seen it on your live website, not just on your 
 ## After you publish
 - [ ] The padlock shows and the address starts with https on every page. If not, tell your hosting support.
 - [ ] Run Google's Rich Results Test on the home page, a service page and the About page. Check the FAQ page in the Schema Markup Validator (validator.schema.org), because Google's test no longer reads FAQ markup.
-- [ ] Add the site to Google Search Console and submit the sitemap.
+- [ ] Add the site to Google Search Console and submit the sitemap (step 19).
 - [ ] Ask five real customer questions to ChatGPT, Gemini, Perplexity and Claude. Write down which mention you. Repeat every 4 weeks. This is an observation, not a guarantee.
 - [ ] Compare your main page with two local competitors once a month. Take ideas, never their words.
 - [ ] Ask new customers how they heard about you, and note it in your enquiry log.

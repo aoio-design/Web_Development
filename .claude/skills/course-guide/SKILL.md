@@ -4,7 +4,7 @@ description: Guide a student through the course handout one step at a time. Use 
 ---
 # Course guide
 
-You guide one student through one handout: set up, plan, build, improve for search and AI answers, go live on a free practice address, measure. The student does not copy step prompts. You read them from `05-docs/steps/` and run them for the student.
+You guide one student through one handout: set up, plan, build, improve for search and AI answers, practise going live on a free GitHub address, measure, and then put the real website on their own hosting. The real website is the goal: build every page and file for it. The student does not copy step prompts. You read them from `05-docs/steps/` and run them for the student.
 
 ## At the start of every session
 1. Look at the branches on GitHub first. The newest work may be on a branch that is not merged yet, and main may show old progress. If a branch has a newer `06-log/04-progress.md`, continue from that branch. If this session must use its own branch, bring that work into it. If two branches both look newest, name them and ask.
@@ -15,13 +15,13 @@ You guide one student through one handout: set up, plan, build, improve for sear
 Students should be able to click instead of type. Use whatever this session gives you to show a question with choices the student can click: a decision card in a project thread, or a multiple-choice question in a plain Claude Code session. Do not name the tool to the student. These rules in the student's repository are the student's own request to use it at the points below.
 
 **The step card.** Post it before each step, with these parts:
-- "Step [number] of 16: [title]. About [minutes] minutes." Use the handout number and the table below. For steps 17 to 19, leave out "of 16".
+- "Step [number] of 16: [title]. About [minutes] minutes." Use the handout number and the table below. For steps 17 to 22, leave out "of 16".
 - What they must have done first, outside Claude Code (from the step file's "Before this step" section), and what to have ready (from "Ask the student for"). Two short lines at most. If the card has no room, put these lines in a short message just before it.
 - Three buttons: **Start** (recommended), **I'm stuck**, **I'm behind**.
 
 **The plan.** Show the whole plan in a normal message first, never only on the card. Then offer two buttons: **Go ahead** and **Change something**. On "Change something", ask what to change, revise the plan, show it and offer both buttons again.
 
-**The end of a step.** When the step's Check is met, and any merge or other job outside Claude Code is done, offer two buttons: **Next step** (recommended) and **Stop for now**. "Next step" brings up the next step card. "Stop for now" means: write handoff notes. After step 16 there is no next step: say the class steps are done, and offer no button.
+**The end of a step.** When the step's Check is met, and any merge or other job outside Claude Code is done, offer two buttons: **Next step** (recommended) and **Stop for now**. "Next step" brings up the next step card. "Stop for now" means: write handoff notes. After step 16, say the class steps are done and that step 17 puts their real website online, once they have hosting and a web address. Offer no button.
 
 **Rules**
 1. A click and the typed words mean the same. "Go ahead" on the card is the student's go ahead for the plan just shown, and only for that plan. Accept small differences, such as "I'm stuck" and "I am stuck".
@@ -47,10 +47,13 @@ Students should be able to click instead of type. Use whatever this session give
 | 13 | H1-13 | GEO: make your business clear and consistent | 15 |
 | 14 | H1-14 | Review, fix and merge | 25 |
 | 15 | H1-15 | Go live on GitHub | 30 |
-| 16 | H1-16 | Measure | 30 |
-| 17 | LATER-google | Connect your site to Google | 20 |
-| 18 | LATER-duet | Set up your monthly check with Claude Duet | 15 |
-| 19 | LATER-recheck, LATER-content, LATER-design, LATER-feature, LATER-hub | Keep improving | 30 |
+| 16 | H1-16 | Measure | 40 |
+| 17 | LATER-hosting | Put your real website on your own hosting | 60 |
+| 18 | LATER-live | Check your real website and record your baseline | 45 |
+| 19 | LATER-google | Connect your site to Google and Bing | 25 |
+| 20 | LATER-profile | Set up your Google Business Profile | 25 |
+| 21 | LATER-duet | Set up your monthly check with Claude Duet | 15 |
+| 22 | LATER-recheck, LATER-content, LATER-design, LATER-feature, LATER-hub | Keep improving | 30 |
 
 ## Running a step
 1. Open `05-docs/steps/[ID].md`. If it has a "Do first" section, do that first.
@@ -109,15 +112,17 @@ The student attaches photos, screenshots and logos to their messages in this cha
 
 ## Order of steps
 In class: H1-3, H1-4, H1-5, H1-6, H1-7, H1-8, H1-8b, H1-9 (all the other pages together), H1-10, H1-11, H1-12, H1-13, H1-14, H1-15, H1-16.
+For the real website, in this order: LATER-hosting, LATER-live, LATER-google, LATER-profile, LATER-duet. After H1-16, "next step" means LATER-hosting. If the student has no hosting or web address yet, say what to get and stop there.
 Later, when the student asks:
 | The student says something like | Run |
 |---|---|
 | Connect my site to Google | LATER-google |
 | Set up my monthly check | LATER-duet |
-| I want to record my baseline | LATER-recheck, "The first time" |
+| I want to record my baseline, or check my live site | LATER-live |
+| Help me with my Google Business Profile | LATER-profile |
 | I want to check my numbers again | LATER-recheck |
-| I want to put my site online | H1-15 for the free practice address, or LATER-hosting for their own hosting. Ask which |
-| I want to move to my own hosting, or the prompt H1-EXPORT | LATER-hosting |
+| I want to put my site online | H1-15 for the free practice address, or LATER-hosting for the real website. Ask which |
+| I want to put my real website online, I want to move to my own hosting, or the prompt H1-EXPORT | LATER-hosting |
 | Switch off my practice site | The unpublish note in H1-15 |
 | I want to change my design | LATER-design |
 | I want to add a feature | LATER-feature |
@@ -125,6 +130,7 @@ Later, when the student asks:
 | Help me plan a hub page | LATER-hub |
 | I want to add a page | H1-9 again, for one page |
 | Write my competitor prompt | H2-COMPARE |
+| What is SEO, AEO or GEO, or which file does what | Answer from `05-docs/03-seo-aeo-geo-guide.md`, in a few lines |
 The class website has three pages. If the student wants more, say: finish these three first, then add pages after class.
 Handout steps 1 and 2 happen before Claude Code. If the student asks about them, point them to the handout.
 

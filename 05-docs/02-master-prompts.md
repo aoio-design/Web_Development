@@ -1,6 +1,6 @@
 # Master prompts
 
-You paste three prompts into Claude Code. H1-SETUP, once, copies the course template into your repository. H1-START starts every session after that. H1-PUBLISH, in step 15, puts a practice copy of your site online. After class, H1-EXPORT helps you move to your own hosting. Claude reads the step prompts in 05-docs/steps and runs them for you.
+You paste three prompts into Claude Code. H1-SETUP, once, copies the course template into your repository. H1-START starts every session after that. H1-PUBLISH, in step 15, puts a practice copy of your site online. In step 17, H1-EXPORT helps you put your real website on your own hosting. Claude reads the step prompts in 05-docs/steps and runs them for you.
 
 A few jobs happen in other tools: ChatGPT or Gemini, Claude Duet and a Claude chat. Claude fills those prompts in from your files, shows them in its reply and saves a copy in 07-outgoing/prompts. You copy them and paste them into the other tool. The samples are below, so you can see the pattern.
 
@@ -59,15 +59,15 @@ Check: Do not copy anything until I reply: yes, publish. When I say the site is 
 
 ---
 
-## H1-EXPORT: Move your site to your own hosting (optional, after class)
-Paste in: your Claude Code thread, when you have hosting.
+## H1-EXPORT: Put your real website on your own hosting
+Paste in: your Claude Code thread, in handout step 17, when you have hosting and a web address.
 
 ```text
-Role: You are my website moving helper. I am not technical.
-Task: Give me detailed instructions to download my website from GitHub and upload it by hand to the hosting I choose.
+Role: You are my website launch helper. I am not technical.
+Task: Help me put my real website online at my own web address. Give me detailed instructions to download my website from GitHub and upload it by hand to the hosting I choose.
 Context: My website is the 03-site folder in the main branch of my private repository. Follow 05-docs/steps/LATER-hosting.md. Ask me for my hosting company, my web address, and if there is already a website at that address.
 Constraints: Look up my hosting company's own help pages first, and give me the links. If you cannot confirm a button or menu name, say so. Do not guess. Never connect to my hosting. Never ask for my password. If there is already a website, tell me how to back it up before I replace anything.
-Output: Numbered steps, in this order: put my web address on my pages, merge, download, unzip, upload, check, then switch off my GitHub practice site.
+Output: Numbered steps, in this order: put my web address in my files, merge, download, unzip, upload, set up the padlock and the 404 page, look at the site, then switch off my GitHub practice site.
 Check: Give me one part at a time. Wait until I say done before the next part.
 ```
 

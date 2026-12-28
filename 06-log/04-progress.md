@@ -32,7 +32,9 @@ Practice address: (made in step 15)
 
 | Step | What | Done (date) | Branch |
 |---|---|---|---|
-| LATER-hosting | Move to your own hosting, switch off the practice site | | |
-| LATER-recheck | Real baseline at your own web address, then every 4 weeks | | |
-| LATER-google | Connect your live site to Google Search Console | | |
-| LATER-duet | Monthly check with Claude Duet (live sites) | | |
+| LATER-hosting | Step 17: real website on your own hosting | | |
+| LATER-live | Step 18: check the live site, record the real baseline | | |
+| LATER-google | Step 19: connect the site to Google and Bing | | |
+| LATER-profile | Step 20: Google Business Profile, and the same facts elsewhere | | |
+| LATER-duet | Step 21: monthly check with Claude Duet | | |
+| LATER-recheck | Step 22: check your numbers every 4 weeks (write the last date) | | |

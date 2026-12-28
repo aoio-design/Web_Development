@@ -1,6 +1,6 @@
 # LATER-feature: Add a feature to your website
 
-Handout step 19. Use any time after the course.
+Handout step 22. Use any time after the course.
 
 ## Before this step, the student does (outside Claude Code)
 Nothing.
