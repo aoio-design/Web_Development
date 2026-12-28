@@ -20,9 +20,12 @@ These numbers are (practice, or real baseline):
 
 | What I measure | Tool | Date | Result | What it means |
 |---|---|---|---|---|
-| Speed: phone score, and the biggest problem | PageSpeed Insights | | | |
-| Search: is my business on the first page for my main phrase | Google Search | | | |
-| AI visibility: answers that name my business | My five questions in ChatGPT and Gemini | | | |
+| SEO: speed score on a phone, and the biggest problem | PageSpeed Insights | | | |
+| SEO: is my business on the first page for my main phrase | Google Search | | | |
+| AEO: answers that link to my page or use its facts | My five questions in ChatGPT and Gemini | | | |
+| GEO (AI visibility): answers that name my business | My five questions in ChatGPT and Gemini | | | |
+
+Other businesses named in the answers:
 
 My five questions (ask the same ones at every check):
 
@@ -40,7 +43,7 @@ Three to five actions, in the order you will do them. Three is enough. Under "Ch
 
 ## Section E: my own web address, after the course
 
-On the day your site goes live at your own web address, record your real baseline in the first row. Then check every 4 weeks. Use the same phrase, the same five questions and the same tools. Do not compare with your practice numbers. This section is not part of your assessment.
+On the day your site goes live at your own web address, record your real baseline in the first row (step 18). Then check every 4 weeks. Use the same phrase, the same five questions and the same tools. Do not compare with your practice numbers. This section is not part of your assessment.
 
-| Date | Speed | Search | AI visibility | What I changed since the last check |
-|---|---|---|---|---|
+| Date | SEO: speed | SEO: search | AEO: my page used | GEO: my business named | Enquiries since the last check | What I changed since the last check |
+|---|---|---|---|---|---|---|

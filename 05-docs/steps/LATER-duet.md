@@ -1,6 +1,6 @@
 # LATER-duet: Set up your monthly check with Claude Duet
 
-Handout step 18. The site must be live at the student's own web address. Do not set this up for the practice address.
+Handout step 21. The site must be live at the student's own web address. Do not set this up for the practice address.
 
 ## Before this step, the student does (outside Claude Code)
 Your site is live at your own web address, and you have recorded your real baseline.

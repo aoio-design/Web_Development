@@ -1,6 +1,6 @@
-# LATER-google: Connect your site to Google Search Console
+# LATER-google: Connect your site to Google, and to Bing
 
-Handout step 17. The site must be live at the student's own web address. Do not set this up for the practice address.
+Handout step 19. The site must be live at the student's own web address. Do not set this up for the practice address.
 
 ## Before this step, the student does (outside Claude Code)
 Open search.google.com/search-console. Choose "URL prefix", type your full web address and click "Continue". Open the "HTML tag" method and copy the line. Do not click "Verify" yet.
@@ -21,5 +21,9 @@ Check: Check that the live sitemap.xml uses my live address. When the change is 
 ## After the prompt
 When the student says Google has verified the site, add it to the newest row in Section E: Google Search Console, and what it shows. "No data yet" is a real result.
 
+Two extras, only if the student wants them:
+- Search Console has a report on how often pages are shown in Google's generative AI results. A new or small site may not see it, or may see nothing yet. That is an AEO number for Section E.
+- Bing Webmaster Tools (bing.com/webmasters, free account) can take over a site from Search Console, and has a report on how often Microsoft's AI cites the pages. If you do not know its current screens, say so and look up its help pages.
+
 ## Next step
-None. Suggest LATER-duet if it is not set up.
+LATER-profile.
