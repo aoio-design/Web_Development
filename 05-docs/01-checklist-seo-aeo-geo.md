@@ -51,7 +51,12 @@ This list is for your real website, at your own web address. Tick each box only 
 ## GEO: be trusted and cited by AI tools
 - [ ] The home page has Organisation or LocalBusiness markup with your real name, address, phone and logo.
 - [ ] Every page has markup for everything on it that has a type (service, FAQ, article, a named person), not one generic block.
-- [ ] The About page says plainly who you are, where you are and what you do. Real credentials only.
+- [ ] The About page says plainly who you are, where you are and what you do. Real credentials only. Facts about the business are enough. Naming a person is optional, and only if they agreed.
+- [ ] Each main page shows at least one true thing only your business can say: a real job, how you do the work, your own number or your own photo.
+- [ ] Reviews on your site are real, and the customer agreed.
+- [ ] Any health, money or legal claim names an official source and links to it.
+- [ ] Articles show a true date. "Last updated" changes only when the content changed.
+- [ ] Links to your own social pages are in your business markup (sameAs).
 - [ ] No claim such as "best" or "leading" without proof you can show.
 - [ ] Your facts match on your Google Business Profile and social pages.
 - [ ] Decide on purpose whether AI crawlers may read your site, and say so in robots.txt. Do not leave it to accident. Look for a Disallow line under the names of AI crawlers, such as GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended. Names change, so check each AI company's page.

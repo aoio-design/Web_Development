@@ -52,6 +52,9 @@ Show me buttons where you can, so I can click instead of type. I ask you to do t
 - Mobile first. Check the layout on a phone width.
 - One H1 per page. Headings go down in order (H1, then H2, then H3), with no level skipped.
 - Right under the H1, write an answer paragraph: two or three plain sentences that say what the page is about, who it is for and the key facts. Use only facts from the fact sheet.
+- Build with proof from the first page. Use what is in the "Proof" part of the fact sheet: real jobs, how the work is done, my own numbers, photos and licences. Leave out what I did not give. Never invent proof or leave an empty space for it.
+- Facts about the business are enough for the About page. Name a person only if I ask for it and the fact sheet says they agreed.
+- A health, money or legal claim names an official source and links to it. An article shows its true date.
 - Every page has a title tag and a meta description written for this business. For a local business, the title names the service and the area, for example "Sourdough pre-order in Tiong Bahru | Mei's Bakes". The meta description only promises what the page really says.
 - Every meaningful image has descriptive alt text. Images are compressed. Give image and video sizes in the page so nothing jumps.
 - Text must be easy to read against its background.

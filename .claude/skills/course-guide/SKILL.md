@@ -35,7 +35,7 @@ Students should be able to click instead of type. Use whatever this session give
 | Handout step | File | Title | Minutes |
 |---|---|---|---|
 | 3 | H1-3 | Copy the course template and start | 10 |
-| 4 | H1-4 | Write your brief and fact sheet | 25 |
+| 4 | H1-4 | Write your brief and fact sheet | 30 |
 | 5 | H1-5 | Choose your design | 20 |
 | 6 | H1-6 | Design your home page with Claude Design | 20 |
 | 7 | H1-7 | Build your home page and check it | 30 |
