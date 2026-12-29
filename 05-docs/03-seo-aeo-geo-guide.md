@@ -43,7 +43,7 @@ What affects it: whether Google can open your pages, whether they match what peo
 ## Working files
 
 - **05-keyword-map-and-plan.md:** Section A gives each page one phrase. Sections B to E hold your numbers and actions. Improve it with your customers' own words. Then do the actions, because a plan alone changes nothing. *Steps 4, 10, 16 and 18.*
-- **02-fact-sheet.md:** the only source of facts for your pages. Improve it by filling every line marked NOT PROVIDED. *Step 4.*
+- **02-fact-sheet.md:** the only source of facts for your pages. Its "Proof" part holds true things only your business can say. Improve it by filling every line marked NOT PROVIDED. *Step 4.*
 - **01-BRIEF.md:** your pages, your visitor and the one action you want. Keep it to one main action. *Step 4.*
 - **03-design.md and 01-shot-list.md:** they affect speed and the phone layout. Choose few fonts and light pictures. *Steps 5, 6 and 8.*
 - **Audit reports (06-log/02-audits):** what Claude found. Fix the worst problem first. *Step 10.*
@@ -95,6 +95,8 @@ GEO means helping AI tools know your business, trust it, name it and describe it
 
 AEO is about your page being used. GEO is about your business being named. The work overlaps, and Google says both are still SEO.
 
+Something only your business can say also helps, such as a real job, how you do the work, or your own numbers.
+
 What affects it: a clear identity, the same facts everywhere, real mentions and reviews on other sites, proof you can show, up-to-date facts, and pages that AI search crawlers can open.
 
 ## Tools
@@ -113,9 +115,9 @@ What affects it: a clear identity, the same facts everywhere, real mentions and 
 
 ## Website files
 
-- **About and contact page:** says who you are, where you are, what you do and since when. Improve it with real credentials. No "best" or "leading" without proof. *Steps 9 and 13.*
+- **About and contact page:** says who you are, where you are, what you do and since when. Improve it with real credentials, a real job and your own photos. Facts about the business are enough. You do not need to name a person. No "best" or "leading" without proof. *Steps 9 and 13.*
 - **index.html (Home):** holds your business name, area and contact details. Improve it by making them match your fact sheet exactly. *Steps 7 and 13.*
-- **Structured data inside each page (LocalBusiness or Organisation, and Person):** states your name, address, phone and hours for machines. Improve it by using your own web address and updating it when a fact changes. *Steps 13 and 17.*
+- **Structured data inside each page (LocalBusiness or Organisation, and Person):** states your name, address, phone and hours for machines. Improve it by using your own web address, adding links to your own social pages, and updating it when a fact changes. *Steps 13 and 17.*
 - **robots.txt:** the same check as in AEO. Open it on your live site too, because some hosting services add their own rules. *Step 18.*
 - **llms.txt (optional):** a short text file about your business for AI tools. It has no proven effect, and Google says Search does not use it. If you add one, use only facts from your fact sheet. *No step makes it. Ask Claude if you want one.*
 

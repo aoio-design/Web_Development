@@ -21,5 +21,7 @@ Check: Ask me if I already have a profile, so I do not make a second one. Wait f
 ## After the prompt
 Google's help pages: get started (support.google.com/business/answer/7039811), add or claim a business (support.google.com/business/answer/2911778), and verify it (support.google.com/business/answer/7107242). Google chooses how to verify, and it can take some days. Save the table in 07-outgoing/places-to-check.md.
 
+When a profile or listing is live, offer to add its link to the fact sheet and to the business markup (sameAs). If the student says yes, change only those two, then run the "publish my changes" loop.
+
 ## Next step
 LATER-duet.
